@@ -1,0 +1,37 @@
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+margin: 0;
+padding: 20px;
+background-color: #172e23;
+color: #ffffff;
+}
+header {
+text-align: center;
+margin-bottom: 30px;
+}
+h1, h2 {
+color: #ffffff;
+}
+pre {
+background-color: #172e23;
+color: #f7f7f7;
+padding: 15px;
+border-radius: 5px;
+
+}
+.emoji-example {
+font-size: 1.5em;
+margin: 20px 0;
+}
+.algorithm-box {
+background-color:#172e23;
+border: 2px solid #172e23;
+border-radius: 10px;
+padding: 20px;
+margin: 20px 0;
+text-align: center;
+}
+.algorithm-step {
+margin: 10px 0;
+}

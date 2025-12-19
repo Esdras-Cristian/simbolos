@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página explicativa sobre a tag HEAD e seus elementos em HTML, incluindo charsets, meta tags, title, base, e uso de emojis.">
+    <meta name="keywords" content="HTML, HEAD, meta, charset, UTF-8, emojis, title, base">
+    <meta name="author" content="Seu Nome">
+    <title>Conceitos da Tag HEAD em HTML</title>
+
+    <link rel="stylesheet" href="STYLE.CSS">
+
+</head>
+<body>
+
+<header>
+    <h1>Conceitos da Tag HEAD em HTML</h1>
+    <p>Entenda como funciona a seção &lt;head&gt;e seus elementos essenciais.</p>
+</header>
+
+<main>
+
+
+    <h2>1. Qual a utilidade da tag HEAD e quais os elementos HTML que podem ser usados dentro do head?</h2>
+    <p>A tag &lt;head&gt; contém metadados sobre o documento HTML — ou seja, informações que <strong>não são exibidas diretamente</strong> ao usuário, mas são usadas pelo navegador, mecanismos de busca e outros serviços.</p>
+    <p><strong>Elementos permitidos dentro da tag &lt;head&gt;:</strong></p>
+    <ul>
+        <li>&lt;title&gt;</li>
+        <li>&lt;base&gt;</li>
+        <li>&lt;link&gt;</li>
+        <li>&lt;meta&gt;</li>
+        <li>&lt;style&gt;</li>
+        <li>&lt;script&gt; (embora frequentemente colocado no&lt;body&gt;)</li>
+    </ul>
+
+
+
+    <h2>2. Utilidade e funcionamento das tags meta, title e base </h2>
+
+    <p><strong>&lt;meta&gt;</strong>: Define metadados como conjunto de caracteres, autor, descrição, palavras-chave, viewport, etc.</p>
+    &lt;meta charset="UTF-8"&gt;
+&lt;meta name="description" content="Exemplo de descrição"&gt;
+
+    <p><strong>&lt;title&gt;</strong>: Define o título da página (exibido na aba do navegador).</p>
+    <pre>&lt;title&gt;Minha Página Web&lt;/title&gt;</pre>
+
+    <p><strong>&lt;base&gt;</strong>: Especifica uma URL base para todos os links relativos da página.</p>
+    <pre>&lt;base href="https://meusite.com/"&gt;</pre>
+    <p>Com isso, um link como &lt;a href="sobre"&gt; será interpretado como https://meusite.com/sobre.</p>
+
+
+
+    <h2>3. O que é um charset? Qual a sua utilidade?</h2>
+    <p>Charset (ou "conjunto de caracteres") define como os bytes do arquivo HTML são interpretados como letras, símbolos e emojis. Ele garante que caracteres especiais (como ç, á, €, 🙂) sejam exibidos corretamente.</p>
+
+
+
+    <h2>4. Caso o charset não seja definido, qual será utilizado por padrão?</h2>
+    <p>Se nenhum charset for definido, o navegador tentará adivinhar com base em heurísticas, mas o padrão moderno (HTML5) assume <strong>UTF-8</strong> se a página for servida via HTTP com o cabeçalho apropriado. Porém, <strong>é altamente recomendado declarar explicitamente</strong> com &lt;meta charset="UTF-8"&gt; para evitar problemas de codificação.</p>
+
+
+
+    <h2>5. Sobre os charsets UTF-8, ASCII, ANSI e ISO-8859-1</h2>
+    <ul>
+        <li><strong>ASCII</strong>: Suporta apenas 128 caracteres (letras inglesas, números e símbolos básicos). Não suporta acentos ou caracteres internacionais.</li>
+        <li><strong>ANSI</strong>: Termo ambíguo; geralmente se refere a codificações Windows-1252 (para ocidental europeu), mas não é padrão web.</li>
+        <li><strong>ISO-8859-1</strong>: Também conhecido como Latin-1. Suporta caracteres da Europa Ocidental (incluindo ç, ñ), mas não cobre emojis ou idiomas asiáticos.</li>
+        <li><strong>UTF-8</strong>: Codificação Unicode que suporta <strong>todos os caracteres do mundo</strong>, incluindo emojis, símbolos matemáticos, ideogramas chineses, etc. É o padrão atual da web.</li>
+    </ul>
+    
+
+
+
+    <h2>6. Como usar símbolos e emojis em páginas web? Exemplos:</h2>
+    <p>Você pode inserir emojis e símbolos diretamente (se o charset for UTF-8) ou usar entidades HTML:</p>
+    <div class="emoji-example">
+        ❤️ ☀️ 💻 🌍 🧠 🚀
+    </div>
+    <p>Ou com entidades:</p>
+    &amp;copy; &amp;lt; &amp;gt; &amp;#128512; (este último é 😄)
+    <p>Resultado: © &lt; &gt; 😄</p>
+
+
+
+    <h2>7. Representação visual: Algoritmo em pseudocódigo com emojis e símbolos</h2>
+    <p>Algoritmo simples de verificação de login, representado visualmente com emojis e formatação HTML:</p>
+
+    <div class="algorithm-box">
+        <div class="algorithm-step">🔑 <strong>INÍCIO</strong></div>
+        <div class="algorithm-step">📝 Leia <em>usuário</em> e <em>senha</em></div>
+        <div class="algorithm-step">❓ <em>usuário == "admin"</em> E <em>senha == "123"</em>?</div>
+        <div class="algorithm-step">✅ SIM → 🎉 "Bem-vindo, Admin!"</div>
+        <div class="algorithm-step">❌ NÃO → ⚠️ "Acesso negado!"</div>
+        <div class="algorithm-step">🔚 <strong>FIM</strong></div>
+    </div>
+
+
+
+
+</main>
+
+
+
+</footer>
+
+</body>
+</html>
